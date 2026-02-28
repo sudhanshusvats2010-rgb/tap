@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: white;
+  background: linear-gradient(-45deg, #ff416c, #ff4b2b, #1e90ff, #00c9a7);
+  background-size: 400% 400%;
+  animation: gradientMove 8s ease infinite;
+}
+
+.container {
+  margin-top: 80px;
+}
+
+#tapBtn {
+  padding: 30px 60px;
+  font-size: 32px;
+  border: none;
+  border-radius: 20px;
+  background: yellow;
+  color: black;
+  cursor: pointer;
+  box-shadow: 0 0 20px yellow;
+  transition: 0.2s;
+}
+
+#tapBtn:hover {
+  box-shadow: 0 0 40px lime;
+}
+
+#tapBtn:active {
+  transform: scale(1.2);
+}
+
+button {
+  padding: 15px 40px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
